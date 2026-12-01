@@ -892,6 +892,35 @@
 
 
 
+string gga = "DAVALEBA CONVERT SHESWOREBULI BOLODANL ";
+Console.WriteLine(gga);
+
+
+
+Console.Write("sheikvanet tqveni PC CLUB saxeli --- ");
+string  oad = Console.ReadLine();
+
+Console.Write("sheikvanet ra egireba 1 saati pc tamashi --- ");
+string oq = Console.ReadLine();
+double ysa = double.Parse(oq);
+
+
+Console.Write("ramdeni pc gaqvt clubshi --- ");
+string qm = Console.ReadLine();
+int ras = int.Parse(qm);
+
+
+Console.Write("sheikvanet pc gamoyenebis sashualo gamoyenebis dro --- ");
+string oqw = Console.ReadLine();
+double iwt = double.Parse(oq);
+
+Console.Write("chaweret yvela xarjis raodenoba: deni,wyali da yvela danarcheni --- ");
+string oba = Console.ReadLine();
+double oma = double.Parse(oq);
+
+double irt = ras * iwt * ysa;
+Console.Write(ras + " kompiuteri " + iwt + " saati " + ysa + " lari " - > irt);
+
 
 
 
