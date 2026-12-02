@@ -427,55 +427,80 @@
 
 
 
-//using System.ComponentModel.Design;
-//using System.Diagnostics;
+//Console.Write("sheikvanet tqveni PC CLUB saxeli --- ");
+//string oad = Console.ReadLine();
+
+//Console.Write("sheikvanet ra egireba 1 saati pc tamashi --- ");
+//string oq = Console.ReadLine();
+//double ysa = double.Parse(oq);
+
+
+//Console.Write("ramdeni pc gaqvt clubshi --- ");
+//string qm = Console.ReadLine();
+//int ras = int.Parse(qm);
+
+
+//Console.Write("sheikvanet pc gamoyenebis sashualo gamoyenebis dro --- ");
+//string oqw = Console.ReadLine();
+//double iwt = double.Parse(oq);
+
+//Console.Write("chaweret yvela xarjis raodenoba: deni,wyali da yvela danarcheni --- ");
+//string oba = Console.ReadLine();
+//double oma = double.Parse(oq);
+
+//double irt = ras * iwt * ysa;
+//Console.Write(ras + " kompiuteri " + iwt + " saati " + ysa + " lari ");
+
+//Console.WriteLine(irt);
+
+
 
 //string ils = "                         IF ELSE            ";
 //Console.WriteLine(ils);
 
 
-//Console.Write("chaweret pitveli ricxvi ---  ");
-//string ri = Console.ReadLine();
-//int ya = int.Parse(ri);
+////Console.Write("chaweret pitveli ricxvi ---  ");
+////string ri = Console.ReadLine();
+////int ya = int.Parse(ri);
 
-//Console.Write("cahweret meore ricxvi --- ");
-//string hs = Console.ReadLine();
-//int ga = int.Parse(hs);
+////Console.Write("cahweret meore ricxvi --- ");
+////string hs = Console.ReadLine();
+////int ga = int.Parse(hs);
 
-//Console.Write("airchiet operacia: +, -, *, /. --- ");
-//string operation = Console.ReadLine();
+////Console.Write("airchiet operacia: +, -, *, /. --- ");
+////string operation = Console.ReadLine();
 
-//if (operation == "+")
-//{
-//    Console.WriteLine(ya + ga);
-//}
-//if (operation == "-") ;
-//{
-//    Console.WriteLine(ya - ga);
-//}
-//if (operation == "*") ;
-//{
-//    Console.WriteLine(ya * ga);
-//}
-//if (operation == "/") ;
-//{
-//    Console.WriteLine(ya / ga);
-//}
+////if (operation == "+")
+////{
+////    Console.WriteLine(ya + ga);
+////}
+////if (operation == "-") ;
+////{
+////    Console.WriteLine(ya - ga);
+////}
+////if (operation == "*") ;
+////{
+////    Console.WriteLine(ya * ga);
+////}
+////if (operation == "/") ;
+////{
+////    Console.WriteLine(ya / ga);
+////}
 
 
 
-//Console.Write("ricxvi1 -- ");
-//string d = Console.ReadLine();
-//int e = Convert.ToInt16(d);
-//Console.Write("ricxvi2 -- ");
-//string f = Console.ReadLine();
-//int q = Convert.ToInt16(f);
-//double o = e / q;
-//Console.WriteLine(o);
-//double v = Convert.ToDouble(o);
-//if (q != 0) ;
-//else
-//    Console.WriteLine("nulze gayofa akrdzalulia ");
+////Console.Write("ricxvi1 -- ");
+////string d = Console.ReadLine();
+////int e = Convert.ToInt16(d);
+////Console.Write("ricxvi2 -- ");
+////string f = Console.ReadLine();
+////int q = Convert.ToInt16(f);
+////double o = e / q;
+////Console.WriteLine(o);
+////double v = Convert.ToDouble(o);
+////if (q != 0) ;
+////else
+////    Console.WriteLine("nulze gayofa akrdzalulia ");
 
 //Console.Write("ricxvi 1 -- ");
 //string b = Console.ReadLine();
@@ -889,37 +914,30 @@
 
 
 
+//using System.ComponentModel.Design;
+
+//Console.Write("chaweret dolaris kursi $ --- ");
+//string gart = Console.ReadLine();
+//double  pat = double.Parse(gart);
+
+//Console.Write("chaweret tqveni tanxa --- ");
+//string gfd = Console.ReadLine();
+//double gff = double.Parse(gart);
+
+//if (gff > 1000) ;
+//{
+//    Console.WriteLine(gff - gff / 100);
+//}
+
+
+//double pqt = gff / pat;
+//Console.WriteLine(pqt);
+
+ 
 
 
 
-string gga = "DAVALEBA CONVERT SHESWOREBULI BOLODANL ";
-Console.WriteLine(gga);
 
-
-
-Console.Write("sheikvanet tqveni PC CLUB saxeli --- ");
-string  oad = Console.ReadLine();
-
-Console.Write("sheikvanet ra egireba 1 saati pc tamashi --- ");
-string oq = Console.ReadLine();
-double ysa = double.Parse(oq);
-
-
-Console.Write("ramdeni pc gaqvt clubshi --- ");
-string qm = Console.ReadLine();
-int ras = int.Parse(qm);
-
-
-Console.Write("sheikvanet pc gamoyenebis sashualo gamoyenebis dro --- ");
-string oqw = Console.ReadLine();
-double iwt = double.Parse(oq);
-
-Console.Write("chaweret yvela xarjis raodenoba: deni,wyali da yvela danarcheni --- ");
-string oba = Console.ReadLine();
-double oma = double.Parse(oq);
-
-double irt = ras * iwt * ysa;
-Console.Write(ras + " kompiuteri " + iwt + " saati " + ysa + " lari " - > irt);
 
 
 
