@@ -363,56 +363,157 @@
 
 
 
-string convert19 = "                        N19";
-Console.WriteLine(convert19);
+//string convert19 = "                        N19";
+//Console.WriteLine(convert19);
 
-int sawyisi = 1000;
-int mb4 = Convert.ToInt32(sawyisi);
-Console.WriteLine(sawyisi);
-Console.Write("ramdenis moixmart 3 dgish ganmavlobashi - ");
-string mb = Console.ReadLine();
-int mb5 = Convert.ToInt32(mb);
-int mb2 = mb4 - mb5;
-if (mb2 >= 0)
+//int sawyisi = 1000;
+//int mb4 = Convert.ToInt32(sawyisi);
+//Console.WriteLine(sawyisi);
+//Console.Write("ramdenis moixmart 3 dgish ganmavlobashi - ");
+//string mb = Console.ReadLine();
+//int mb5 = Convert.ToInt32(mb);
+//int mb2 = mb4 - mb5;
+//if (mb2 >= 0)
+//{
+//    Console.Write(mb2);
+//}
+//else
+//{
+//    Console.WriteLine("Tven limiti amoicura");
+//}
+
+
+
+
+
+//string convert20 = "                                 N20";
+//Console.WriteLine(convert20);
+
+//Console.Write("chaweret ra grs sawvavi --- ");
+//string benz = Console.ReadLine();
+//double benz1 = double.Parse(benz);
+
+//Console.Write("chaweret ramdeni litri benzini gnebavt --- ");
+//string benz2 = Console.ReadLine();
+//double benz3 = double.Parse(benz2);
+
+//double benz4 = benz3 * benz1;
+//Console.Write("tqven unda gadaizadot " +  (Math.Round(benz4, 2)) + " lari " + "chaweret ramden larian ikupiura gaqvt rom xurda davtvalot ");
+//string fuli = Console.ReadLine();
+//int fuli2 = int.Parse(fuli);
+//int fuli3 = (int)(fuli2 - benz4);
+
+//if (fuli2 >= benz4) 
+//{
+//    Console.WriteLine("tqveni xurda aris " + fuli3);
+//}
+//else
+//{
+//    Console.WriteLine("arasakmarisi tanxa");
+//}
+
+
+
+
+//string convert21 = "                          N21";
+//Console.WriteLine( convert21 );
+
+//Console.Write("chaweret ramdeni gaqvt biujeti --- ");
+//string tanxa = Console.ReadLine();
+//int tanxa1  = Convert.ToInt32( tanxa );
+
+//Console.Write("chaweret erti gamis fasi --- ");
+//string sastumro = Console.ReadLine();
+//int sastumro2 = Convert.ToInt32( sastumro );
+
+//Console.Write("chaweret ra girs gameebis raodenoba --- ");a
+//string game = Console.ReadLine();
+//int game1 = Convert.ToInt32( game );
+
+//Console.Write("chaweret transportis xarji --- ");
+//string transport = Console.ReadLine();
+//int transport1 = Convert.ToInt32( transport );
+
+//Console.Write("chaweret sakvenis xarji --- ");
+//string sakvebi = Console.ReadLine();
+//int sakvebi1 = Convert.ToInt32( sakvebi );
+
+//int mtliani = sastumro2+game1+transport1+sakvebi1;
+//int DARCHA = tanxa1 - mtliani;
+//Console.WriteLine("mtliani xarj aris "+ + mtliani + " da tanxa darcha " +  DARCHA);
+
+
+
+
+
+string ifelse1 = "                            IFELSE1";
+Console.WriteLine(ifelse1);
+
+string ri = Console.ReadLine();
+int ya = int.Parse(ri);
+
+Console.Write("cahweret meore ricxvi --- ");
+string hs = Console.ReadLine();
+int ga = int.Parse(hs);
+
+Console.Write("airchiet operacia: +, -, *, /. --- ");
+string operation = Console.ReadLine();
+
+if (operation == "+")
 {
-    Console.Write(mb2);
+    Console.WriteLine(ya + ga);
 }
-else
+if (operation == "-") ;
 {
-    Console.WriteLine("Tven limiti amoicura");
+    Console.WriteLine(ya - ga);
 }
-
-
-
-
-
-string convert20 = "                                 N20";
-Console.WriteLine(convert20);
-
-Console.Write("chaweret ra grs sawvavi --- ");
-string benz = Console.ReadLine();
-double benz1 = double.Parse(benz);
-
-Console.Write("chaweret ramdeni litri benzini gnebavt --- ");
-string benz2 = Console.ReadLine();
-double benz3 = double.Parse(benz2);
-
-double benz4 = benz3 * benz1;
-Console.Write("tqven unda gadaizadot " +  (Math.Round(benz4, 2)) + " lari " + "chaweret ramden larian ikupiura gaqvt rom xurda davtvalot ");
-string fuli = Console.ReadLine();
-int fuli2 = int.Parse(fuli);
-int fuli3 = (int)(fuli2 - benz4);
-
-if (fuli2 >= benz4) 
+if (operation == "*") ;
 {
-    Console.WriteLine("tqveni xurda aris " + fuli3);
+    Console.WriteLine(ya * ga);
 }
-else
+if (operation == "/") ;
 {
-    Console.WriteLine("arasakmarisi tanxa");
+    Console.WriteLine(ya / ga);
 }
 
 
+string ifelse2 = "                       N2";
+Console.WriteLine(ifelse2);
+
+
+//Console.Write("dabewdet ricxvi --- ");
+//string gf = Console.ReadLine();
+//int ys = int.Parse(gf);
+
+//if (ys > 0) 
+//{
+//    Console.WriteLine("tqveni ricxvi aris dadebiti");
+//    Console.WriteLine(ys * 2);
+//}
+//if (ys < 0) 
+//{
+//    Console.WriteLine("tqveni ricxvi aris uaryofiti");
+//}
+//else {
+//} 
+
+
+
+
+
+
+
+//Console.Write("CHAWERET RICXVI --- ");
+//string fd = Console.ReadLine();
+//int re = int.Parse(fd);
+
+//if (re%2==0)
+//{
+//    Console.WriteLine(re / 2);
+//}
+//else {
+//    Console.WriteLine(re * 3);
+//}
 
 
 
@@ -424,6 +525,75 @@ else
 
 
 
+//Console.Write("chaweet tqveni saxeli --- ");
+//string hp = Console.ReadLine();
+
+//Console.Write("sheikvanet tqveni asaski --- ");
+//string gx = Console.ReadLine();
+//int yx = int.Parse(gx);
+
+//if (yx >= 0) ;
+//{
+//    Console.WriteLine("tqven xart srulwlovani ");
+//}
+//if (yx < 18) ;
+//{
+//    Console.WriteLine("tqven ar xart srul wlovani");
+//} 
+//if (yx < 0) ;
+//{
+//    Console.WriteLine("asaki araa swori sheasworet ");
+//}
+//if (yx > 120) ;
+//{
+//    Console.WriteLine("asaki araa swori sheasworet");
+//}
+
+
+
+
+
+
+
+
+
+
+//Console.Write("chaweret migebuli qula 0-100 --- ");
+//string fx = Console.ReadLine();
+//double px = double.Parse(fx);
+
+//if (px >= 90) ;
+//{
+//    Console.WriteLine("excellent");
+//}
+//if (px <= 100) ;
+//{
+//    Console.WriteLine("excellent");
+//}
+//if (px >= 70) ;
+//{
+//    Console.WriteLine("good");
+//}
+//if (px <= 89) ;
+//{
+//    Console.WriteLine("good");
+//}
+//if (px >= 50) ;
+//{
+//    Console.WriteLine("passed");
+//}
+//if (px <= 69) ;
+//{
+//    Console.WriteLine("passed");
+//}
+//if (px >=0) ;
+//{
+//    Console.WriteLine("failed");
+//}
+//if (px <= 49) ;
+//{
+//    Console.WriteLine("failed");
+//}
 
 
 
@@ -435,6 +605,34 @@ else
 
 
 
+//Console.Write("SHEIKVANET TEMPERSTURA --- ");
+//string pa = Console.ReadLine();
+//double ps = double.Parse(pa);
+
+//if (ps < 0) ;
+//{
+//    Console.WriteLine("frizzing");
+//}
+//if (ps >= 0) ;
+//{
+//    Console.WriteLine("cold");
+//}
+//if (ps <= 15) ;
+//{
+//    Console.WriteLine("cold");
+//}
+//if (ps > 15) ;
+//{
+//    Console.WriteLine("WARM");
+//}
+//if (ps < 25) ;
+//{
+//    Console.WriteLine("warm");
+//}
+//if (ps > 25) ;
+//{
+//    Console.WriteLine("hot");
+//}
 
 
 
@@ -445,6 +643,25 @@ else
 
 
 
+//Console.Write("sheikvane tqvenni balansi --- ");
+//string gl = Console.ReadLine();
+//int ds = int.Parse(gl);
+
+//Console.Write("sheikvane gamosatai tanxa --- ");
+//string ga = Console.ReadLine();
+//int rs = int.Parse(ga);
+
+//if (ds > 0) ;
+//{
+//    Console.WriteLine("ganaxdeba sheidzleba ");
+//}
+//if (rs > 0) 
+//{
+//    Console.WriteLine("ganageba shesruldeba ");
+//}
+//else { 
+//}
+//Console.WriteLine("operacia shewyvetilia");
 
 
 
@@ -453,8 +670,101 @@ else
 
 
 
+//Console.WriteLine("PRODUQTI 2 girs " +  yg);
+
+//Console.Write("ramdeni PRODUQTI 1 gnebavt --- ");
+//string ga = Console.ReadLine();
+//int fx = int.Parse(ga);
+
+//double pa = fg * fx;
+//Console.WriteLine(pa);
+
+//Console.Write("ramdeni produqti 2 gnebavt --- ");
+//string ls = Console.ReadLine();
+//int yc = int.Parse(ls);
+
+//double ka = yg * yc;
+//Console.WriteLine(ka);
+
+//int bc =(int)(pa + ka);
+//Console.WriteLine("jami --- " + bc);
+
+//if (bc >= 200) ;
+//{
+//    Console.WriteLine(bc - bc * 15 / 100);
+//}
+//if (bc > 100) ;
+//{
+//    Console.WriteLine(bc - bc * 10 / 100);
+//}
+//if (bc < 200) 
+//{
+//    Console.WriteLine(bc - bc * 10 / 100);
+//}
+//else {
+//}
 
 
+
+
+
+
+
+
+//Console.Write("ramdeni wis xar --- ");
+//string gf = Console.ReadLine();
+//int yd = int.Parse(gf);
+
+//Console.Write("ramdeni bileti gnebavt --- ");
+//string gc = Console.ReadLine();
+//int ba = int.Parse(gc);
+
+//if (yd < 12) ;
+//{
+//    Console.WriteLine(ba * 10);
+//}
+//if (yd >= 12) ;
+//{
+//    Console.WriteLine(ba * 15);
+//}
+//if (yd <= 17) ;
+//{
+//    Console.WriteLine(ba * 15);
+//}
+//if (yd > 18) 
+//{
+
+
+
+
+
+
+
+
+Console.Write("sheikvanet erti litris fasi --- ");
+string fd = Console.ReadLine();
+double xp = double.Parse(fd);
+Console.WriteLine("erti litri PREMIUM sawvavis fasi aris --- " + xp);
+
+Console.Write("ramdeni litri gnebavt --- ");
+string gc = Console.ReadLine();
+int pm = int.Parse(gc);
+
+Console.Write(" ramdeni gaqvt fuli --- ");
+string pq = Console.ReadLine();
+int mq = int.Parse(pq);
+
+double pa = (double)xp * pm;
+Console.WriteLine(pm + "litris fasi aris " + pa + "lari");
+
+if (mq > pa)
+{
+    Console.WriteLine("dadasturebulia");
+}
+else (pa > mq);
+{
+    Console.WriteLine("arasaskmarisi tanxa");
+}
 
 
 
