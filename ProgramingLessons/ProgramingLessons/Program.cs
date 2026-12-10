@@ -788,42 +788,7 @@
 
 
 
-Console.Write("chaweret pirveli ricxvi --- ");
-string fa = Console.ReadLine();
-double ricxvi1 = double.Parse(fa);
 
-Console.Write("chaweret meore ricxvi --- ");
-string ga = Console.ReadLine();
-double ricxvi2 = double.Parse(ga);
-
-Console.Write("airchet operacia : +,-,*,/ --- ");
-string operation = Console.ReadLine();
-
-if (operation == "+")
-{
-    Console.WriteLine(ricxvi1 + ricxvi2);
-}
-if (operation == "-")
-{
-    Console.WriteLine(ricxvi1 - ricxvi2);
-}
-if (operation == "*")
-{
-    Console.Write(ricxvi1 * ricxvi2);
-}
-if (ricxvi2 == 0)
-{
-    Console.WriteLine("0 ze gayofa ar sheileba");
-}
-if (operation == "/")
-{
-    Console.WriteLine(ricxvi1 / ricxvi2);
-
-}
-else 
-{
-   
-}
 
 
 
@@ -842,10 +807,7 @@ else
 
 
 
-//Console.Write("sheikvanet tqveni saxeli --- ");
-//string saxeli = Console.ReadLine();
-
-//Console.Write("sheikvanet tqveni asaki --- ");
+//    Console.Write("sheikvanet tqveni asaki --- ");
 //string asaki = Console.ReadLine();
 //int asaki2 = int.Parse(asaki);
 
@@ -857,14 +819,14 @@ else
 //{
 //    Console.WriteLine("ASAKI ARAA SWORI");
 //}
-//if (asaki2 < 0)
-//{
-//    Console.WriteLine("asaki araa swori");
-//}
-//else
-//{
-//    Console.WriteLine("tqven xart ara srulwlovani");
-//}
+//    if (asaki2 < 0)
+//    {
+//        Console.WriteLine("asaki araa swori");
+//    }
+//    else
+//    {
+//        Console.WriteLine("tqven xart ara srulwlovani");
+//    }
 
 
 
@@ -899,17 +861,85 @@ else
 
 
 
+Console.Write("chaweret pirveli ricxvi --- ");
+string ricxvi = Console.ReadLine();
+int x = int.Parse(ricxvi);
+
+Console.Write("chaweret meore ricxvi --- ");
+string ricxvi2 = Console.ReadLine();
+int y = int.Parse(ricxvi2);
+
+Console.Write("airche operacia: +,-,*,/, --- ");
+string operation = Console.ReadLine();
+
+if (operation == "+")
+{
+    Console.WriteLine(x + y);
+}
+if (operation == "-")
+{
+    Console.WriteLine(x - y);
+}
+if (operation == "*")
+{
+    Console.WriteLine(x * y);
+}
+if (y == 0)
+{
+    Console.WriteLine(" 0-ze gayofa ar sheizleba");
+}
+if (operation == "/")
+{
+    Console.WriteLine(x / y);
+}
 
 
 
 
+Console.Write("chaweret ramdeni qula miget testshi 0-100 qulidan --- ");
+string qula = Console.ReadLine();
+int qula1 = int.Parse(qula);
 
-
-
-
-
-
-
+if (qula1 >= 90)
+{
+    Console.WriteLine("excelent");
+}
+if (qula1 >= 100)
+{
+    Console.WriteLine("excelent");
+}
+if (qula1 >= 70)
+{
+    Console.WriteLine("good");
+}
+if (qula1 <= 89)
+{
+    Console.Write("good");
+}
+if (qula1 >= 50)
+{
+    Console.Write("passed");
+}
+if (qula1 <= 69)
+{
+    Console.WriteLine("passed");
+}
+if (qula1 >= 0)
+{
+    Console.WriteLine("faied");
+}
+if (qula1 <= 49)
+{
+    Console.WriteLine("failed");
+}
+if (qula1 > 100)
+{
+    Console.WriteLine("bariers acda");
+}
+if (qula1 < 0)
+{
+    Console.WriteLine("bariers acda");
+}
 
 
 
