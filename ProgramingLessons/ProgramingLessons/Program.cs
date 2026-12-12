@@ -851,9 +851,6 @@
 //else
 //{
 //    Console.WriteLine(ricxvi4 > ricxvi1);
-//}
-
-
 
 
 
@@ -884,14 +881,18 @@ if (operation == "*")
 {
     Console.WriteLine(x * y);
 }
-if (y == 0)
+if (y == 0) if (operation == "/")
 {
-    Console.WriteLine(" 0-ze gayofa ar sheizleba");
+    Console.WriteLine("  0-ze gayofa ar sheizleba");
 }
 if (operation == "/")
 {
+
     Console.WriteLine(x / y);
 }
+
+
+
 
 
 
@@ -900,49 +901,116 @@ Console.Write("chaweret ramdeni qula miget testshi 0-100 qulidan --- ");
 string qula = Console.ReadLine();
 int qula1 = int.Parse(qula);
 
-if (qula1 >= 90)
-{
-    Console.WriteLine("excelent");
-}
-if (qula1 >= 100)
-{
-    Console.WriteLine("excelent");
-}
-if (qula1 >= 70)
-{
-    Console.WriteLine("good");
-}
-if (qula1 <= 89)
-{
-    Console.Write("good");
-}
-if (qula1 >= 50)
-{
-    Console.Write("passed");
-}
-if (qula1 <= 69)
-{
-    Console.WriteLine("passed");
-}
-if (qula1 >= 0)
-{
-    Console.WriteLine("faied");
-}
-if (qula1 <= 49)
+if (qula1 < 49)
 {
     Console.WriteLine("failed");
 }
-if (qula1 > 100)
+if (qula1 >= 49) if (qula1 <= 69)
 {
-    Console.WriteLine("bariers acda");
+    Console.WriteLine("passed");
 }
-if (qula1 < 0)
+if (qula1 > 69) if (qula1 <= 89)
 {
-    Console.WriteLine("bariers acda");
+    Console.WriteLine("good");
+}
+if (qula1 >= 90) if (qula1 <= 100)
+{
+    Console.WriteLine("excelent");
 }
 
 
 
+
+Console.Write("chaweret temperatura --- ");
+string temp = Console.ReadLine();
+double temp2 = double.Parse(temp);
+
+if (temp2 < 0)
+{
+    Console.WriteLine(" frezing");
+}
+if (temp2 >= 0) if (temp2 <= 15)
+{
+    Console.WriteLine("cold");
+}
+if (temp2 > 15) if (temp2 < 25)
+{
+    Console.WriteLine("warm");
+}
+if (temp2 > 25)
+{
+    Console.WriteLine("hot");
+}
+
+
+Console.Write("chaweeret tqveni balansi --- ");
+string bal = Console.ReadLine();
+int bal2 = int.Parse(bal);
+
+Console.Write("chaweeret ramdeni lari gamogaqvt --- ");
+string gam = Console.ReadLine();
+int gam2 = int.Parse(gam);
+
+if (gam2 > 0) if (gam2 <= bal2)
+{
+    Console.WriteLine(bal2 - gam2);
+}
+else
+{
+    Console.WriteLine("operacia uaryofilia");
+}
+
+Console.Write("CHAWERET PRODUQTIS RAODENOBA --- ");
+string raodenoba = Console.ReadLine();
+int raodenoba2 = int.Parse(raodenoba);
+
+Console.Write("chaweret (erti) produqtis fasi --- ");
+string fasi = Console.ReadLine();
+double fasi2 = double.Parse(fasi);
+
+double namravli = (double)(raodenoba2 * fasi2);
+Console.WriteLine("tqveni shekveta aris --- " + Math.Round(namravli, 2) + " laris ");
+
+
+if (namravli >= 100) if (namravli < 200)
+{
+    Console.WriteLine(namravli - namravli * 10 / 100 + " lari");
+}
+if (namravli >= 200)
+{
+    Console.WriteLine(namravli - namravli * 15 / 100 + " lari");
+}
+
+
+
+Console.Write("ramdeni bileti gnebavt --- ");
+string bileti = Console.ReadLine();
+int bileti2 = int.Parse(bileti);
+
+Console.Write("randeni wlis xart --- ");
+string asaki = Console.ReadLine();
+int asaki2 = int.Parse(asaki);
+
+if (asaki2 < 0)
+{
+    Console.WriteLine("araswori asaki");
+}
+if (bileti2 < 0)
+{
+    Console.WriteLine("araswori raodenoba");
+}
+if (asaki2 < 12)
+{
+    Console.WriteLine(bileti2 * 10 + " laris");
+}
+if (asaki2 >= 12) if (asaki2 <= 17)
+{
+    Console.WriteLine(bileti2 * 15 + " lari");
+}
+if (asaki2 >= 18)
+{
+    Console.WriteLine(bileti2 * 20 + " lari");
+}
 
 
 
