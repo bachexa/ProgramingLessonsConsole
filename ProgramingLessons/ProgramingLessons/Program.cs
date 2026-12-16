@@ -501,7 +501,8 @@
 
 
 
-
+//string ifelse3 = "                         N3";
+//Console.WriteLine(ifelse3);
 
 //Console.Write("CHAWERET RICXVI --- ");
 //string fd = Console.ReadLine();
@@ -522,7 +523,8 @@
 
 
 
-
+//string ifelse4 = "                         N4";
+//Console.WriteLine(ifelse4);
 
 
 //Console.Write("chaweet tqveni saxeli --- ");
@@ -554,6 +556,7 @@
 
 
 
+//string ifelse = "                            N5";
 
 
 
@@ -600,6 +603,7 @@
 
 
 
+//string ifelse6 = "                             6";
 
 
 
@@ -639,7 +643,7 @@
 
 
 
-
+//string ifelse7 = "                               7";
 
 
 
@@ -1014,31 +1018,358 @@
 
 
 
-      
+//string password = "Andria123";
+
+//Console.Write("chaweret paroli --- ");
+//string password2 = Console.ReadLine();
+
+//if (password == password2)
+//{
+//    Console.WriteLine("access granted ");
+//}
+//else
+//{
+//    Console.WriteLine("chawere paroli");
+//}
+//if (password != password2) if (password2 != null)
+//{
+//    Console.WriteLine("Access denied");
+//}
+
+
+
+//Console.Write("chawere pirveli gverdis sigrdze --- ");
+//string sam = Console.ReadLine();
+//double sam2 = Convert.ToDouble(sam);
+
+//Console.Write("Chawere meore gverdis sigrdze");
+//string kut = Console.ReadLine();
+//double kut2 = Convert.ToDouble(kut);
+
+//Console.Write("chawere esame gverdis sigrdze --- ");
+//string xedi = Console.ReadLine();
+//double xedi2 = Convert.ToDouble(xedi);
+
+//int perimetr = (int)(xedi2 + kut2 + sam2);
+//Console.WriteLine("samkutxedis perimetri aris " + perimetr);
+
+
+//if (sam2 <= 0) if (kut2 > 0) if (xedi2 > 0)
+//{
+//    Console.WriteLine("shecdoma");
+//}
+//if (kut2 <= 0) if (sam2 > 0) if (xedi2 > 0)
+//{
+//    Console.WriteLine("shecdoma");
+//}
+//if (xedi2 <= 0) if (sam2 > 0) if (xedi2 > 0)
+//{
+//    Console.WriteLine("shecdoma");
+//}
+//if (sam2 <= 0) if (kut2 <= 0) if (xedi2 > 0)
+//{
+//    Console.WriteLine("shecdoma");
+//}
+//if (sam2 <= 0) if (xedi2 <= 0) if (kut2 > 0)
+//{
+//    Console.WriteLine("shecdoma");
+//}
+//if (sam2 > 0) if (kut2 <= 0) if (xedi2 <= 0)
+//{
+//    Console.WriteLine("shecdoma");
+//}
+//if (sam2 <= 0) if (kut2 <= 0) if (xedi2 <= 0)
+//{
+//    Console.WriteLine("shecdoma");
+//}
 
 
 
 
 
+//Console.Write("chaweret erti saatis anazgaureba --- ");
+//string ana = Console.ReadLine();
+//double ana2 = Convert.ToDouble(ana);
+
+//Console.Write("sheikvanet ramdeni saati imushavet --- ");
+//string saat = Console.ReadLine();
+//double saat2 = Convert.ToDouble(saat);
+
+//if (saat2 > 0) if (saat2 <= 40)
+//{
+//    Console.WriteLine("tqveni anazgaureba aris --- " + saat2 * 2 + " lari");
+//}
+//if (saat2 > 40)
+//{
+//    Console.WriteLine("tqveni anazgaureba aris --- " + saat2 * 2 * 1.5 + " lari");
+//}
+//if (saat2 < 0)
+//{
+//    Console.WriteLine("magdeni rogor imushave erti");
+//}
+
+
+//string ifelse15 = "                              N15";
+//Console.WriteLine(ifelse15);
+
+
+//Console.Write("sheikvanet ramdeni kvt/st daxarjet --- ");
+//string kv = Console.ReadLine();
+//double kv2 = double.Parse(kv);
+
+//if (kv2 < 0)
+//{
+//    Console.WriteLine("error");
+//}
+//if (kv2 > 0) if (kv2 <= 100)
+//{
+//    Console.WriteLine("tqveni gadasaxadi aris --- " + kv2 * 0.15 + " lari");
+//}
+//if (kv2 > 100) if (kv2 < 300) 
+//{
+//    Console.WriteLine("tqveni gadasaxadi aris --- " + kv2 * 0.20 + " lari"); 
+//}
+//if (kv2 > 300)
+//{
+//    Console.WriteLine("tqveni gadasaxadi aris --- " + kv2 * 0.25 + " lari");
+//}
+
+
+
+
+//using System.Numerics;
+
+//string ifelse16 = "                       N16";
+//Console.WriteLine(ifelse16);
+
+
+//Console.Write("sheikvanet pirveli ricxvi --- ");
+//String dff = Console.ReadLine();
+//int ricxvi1 = Convert.ToInt16(dff);
+
+//Console.Write("sheikvanet meore ricxvi --- ");
+//string ddf = Console.ReadLine();
+//int ricxvi2  = Convert.ToInt16(ddf);
+
+//Console.Write("chawere mesame ricxvi --- ");
+//string asd = Console.ReadLine();
+//int ricxvi3 = Convert.ToInt16(asd);
+
+//if (ricxvi1 > ricxvi2)
+//{
+//    Console.WriteLine(ricxvi1);
+//}
+//else
+//{
+//    Console.WriteLine(ricxvi2);
+//}
+//if (ricxvi1 > ricxvi3)
+//{
+//    Console.WriteLine(ricxvi1);
+//}
+//else
+//{
+//    Console.WriteLine(ricxvi3);
+//}
+//if (ricxvi2 > ricxvi3)
+//{
+//    Console.WriteLine(ricxvi2);
+//}
+//else
+//{
+//    Console.WriteLine(ricxvi3);
+//}
 
 
 
 
 
+//string ifelse17 = "                          N17";
+//Console.WriteLine(ifelse17);
+
+
+//Console.Write("sheikvanet shekvetis fasi --- ");
+//string shek = Console.ReadLine();
+//double shek2 = double.Parse(shek);
+
+//Console.Write("sheikvanaet mitavis mandzili --- ");
+//string mandz = Console.ReadLine();
+//double mandz2 = double.Parse(mandz);
+
+//int pir = (int)(shek2 + 3);
+//int meo = (int)(shek2 + 6);
+//int sam = (int)(shek2 + 10);
+
+
+
+//if (mandz2 > 0) if (mandz2 <= 3)
+//{
+//    Console.WriteLine("sul gadasaxdeli aris --- " + pir);
+//}
+//if (mandz2 > 3) if (mandz2 <= 10)
+//{
+//    Console.WriteLine("sul gadasaxedli aris --- " + meo);
+//}
+//if (mandz2 > 10)
+//{
+//    Console.WriteLine("sul gadasaxdeli aris --- " + sam);
+//}
+//if (shek2 > 100)
+//{
+//    Console.WriteLine("mitana aris uvaso gadasaxeli aris --- " + shek2);
+//}
 
 
 
 
 
+//string ifelse18 = "                          N18";
+//Console.WriteLine(ifelse18);
+
+
+//int sic = 100;
+//Console.WriteLine("sawyisi HP aris --- " + sic);
+
+//Console.Write("sheikvanet ramdeni zianii mieyena --- ");
+//string zi = Console.ReadLine();
+//int zi2 = int.Parse(zi);
+
+//Console.Write("sheikvanet ramdeni agdena moemata --- ");
+//string ag = Console.ReadLine();
+//int ag2 = int.Parse(ag);
+
+//int dar = sic - zi2 + ag2;
+
+//if (zi2 < 0) if (zi2 >= 100)
+//{
+//    Console.Write("arasworad chawereli riani");
+//}
+//else
+//{
+//    Console.WriteLine("");
+//}
+//if (ag2 < 0) if (ag2 >= 100) if (ag2 >= zi2) 
+//{
+//    Console.WriteLine("araswored chawerili zda");
+//}
+//else
+//{
+//    Console.WriteLine("");
+//}
+//if (dar > 0) if (dar < 100)
+//{
+//    Console.WriteLine("");
+//}
+//else
+//{
+//    Console.WriteLine("HP darcha --- " + dar);
+//}
+
+
+
+
+//string ifelse19 = "                                 N19";
+//Console.WriteLine(ifelse19);
+
+
+
+
+//Console.Write("sheikvanet tqveni shemosavali --- ");
+//string she = Console.ReadLine();
+//int she2 = int.Parse(she);
+
+//Console.Write("sheiyvanet tqvi valdebulebebi --- ");
+//string val = Console.ReadLine();
+//int val2 = int.Parse(val);
+
+//Console.Write("sheikvanet axali gadasaxadi --- ");
+//string gad = Console.ReadLine();
+//int gad2 = int.Parse(gad);
+
+//if (gad2 > 0)
+//{
+//    Console.WriteLine("");
+//}
+//else
+//{
+//    Console.WriteLine("shecdoma");
+//}
+//if (gad2 + val2 < she2 * 40 / 100)
+//{
+//    Console.WriteLine("");
+//}
+//else
+//{
+//    Console.WriteLine("araa damtkicebuli");
+//}
+
+//double proc = (double)(she2 - (gad2 + val2))/12;
+//Console.WriteLine("tqveni yovel tviuri --- " +  Math.Round(proc, 2));
 
 
 
 
 
+//string ifelse20 = "                                    N20";
+//Console.WriteLine(ifelse20);
 
 
 
 
+//Console.Write("sheikvane pirveli sporcmenis qula --- ");
+//string qula = Console.ReadLine();
+//int qula1 = int.Parse(qula);
 
+//Console.Write("chawere meore sporcmenis qula --- ");
+//string qqul = Console.ReadLine();
+//int qula2 = int.Parse(qula);
+
+//Console.Write("chaweret mesma sporcemis qula --- ");
+//string qqul2 = Console.ReadLine();
+//int qula3 = int.Parse(qula);
+
+//if (qula1 > qula2) if (qula1 > qula3)
+//{
+//    Console.WriteLine(qula1);
+//}
+//else
+//{
+//    Console.WriteLine(qula3);
+//}
+
+
+
+string ifelse21 = "                                N21";
+Console.WriteLine(ifelse21);
+
+
+Console.Write("sheikvanet sawyisis maragi --- ");
+string mar =  Console.ReadLine();
+int maragi = int.Parse(mar);
+
+Console.Write("chaweret gayidulis raodenoba --- ");
+string gayi = Console.ReadLine();
+int gayiduli = int.Parse(gayi);
+
+Console.Write("chaweret ramdenit sheavset maragi --- ");
+string mars = Console.ReadLine();
+int maragi2 = int.Parse(mars);
+
+if (gayiduli <= maragi)
+{
+    Console.Write("");
+}
+else
+{
+    Console.WriteLine("ara sakmarisi maragi !!!");
+}
+if (maragi2 + (maragi-gayiduli) >= 10)
+{
+    Console.WriteLine("stock ok");
+}
+else
+{
+    Console.WriteLine("low stock");
+}
 
 
